@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  background: #f2dae1;
+  color: #301e27;
+  font: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem) / 1.65 Georgia, "Times New Roman", serif;
+}
+
+main {
+  max-width: 35em;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 5vw, 4rem) clamp(1.25rem, 6vw, 3rem) 4em;
+  overflow-wrap: anywhere;
+}
+
+h2 {
+  margin: 1.8em 0 0.65em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #ba8899;
+  color: #64233f;
+  font-size: 2em;
+  font-weight: normal;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+h2:first-child {
+  margin-top: 0;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 0.4em;
+}
+
+h2:first-child::after {
+  content: "";
+  flex: 0 0 2em;
+  height: 1.95em;
+  margin-bottom: -0.3em;
+  background: url("../images/eastern-redbud.svg") center bottom / contain no-repeat;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+p + p {
+  margin-top: 1em;
+}
+
+.poem {
+  margin: 1.75em auto;
+  color: #53273a;
+  font-family: "MedievalSharp", Georgia, serif;
+  font-size: clamp(0.9375rem, 3.8vw, 0.95em);
+  text-align: center;
+}
+
+/* Give verse a little more room for its original line breaks on phones. */
+@media (max-width: 28rem) {
+  .poem {
+    margin-inline: -0.5rem;
+  }
+}
