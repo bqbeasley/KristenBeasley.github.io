@@ -48,17 +48,28 @@ p + p {
   margin-top: 1em;
 }
 
+.dialogue,
 .poem {
   margin: 1.75em auto;
-  color: #53273a;
-  font-family: "MedievalSharp", Georgia, serif;
-  font-size: clamp(0.9375rem, 3.8vw, 0.95em);
+  color: #762949;
+  font-family: "Lora", Georgia, serif;
+}
+
+.dialogue {
+  padding-inline-start: clamp(0.8rem, 3vw, 1.5rem);
+  border-inline-start: 2px solid #ce96aa;
+  text-align: left;
+}
+
+.poem {
+  font-style: italic;
+  font-size: clamp(1rem, 4vw, 1em);
   text-align: center;
 }
 
 /* Give verse a little more room for its original line breaks on phones. */
 @media (max-width: 28rem) {
   .poem {
-    margin-inline: -0.5rem;
+    margin-inline: -0.75rem;
   }
 }
